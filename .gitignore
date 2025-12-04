@@ -1,0 +1,313 @@
+# ==============================================
+# Python
+# ==============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# ruff
+.ruff_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ==============================================
+# IDE и редакторы
+# ==============================================
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-*
+
+# Vim
+*.swp
+*.swo
+*~
+
+# IntelliJ
+out/
+
+# ==============================================
+# Окружение и конфигурация
+# ==============================================
+
+# Файлы окружения
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Переменные окружения (секреты)
+secrets/
+secret/
+secrets.yaml
+secrets.yml
+config/secrets.*
+
+# Конфигурационные файлы с чувствительными данными
+config/local.yaml
+config/local.yml
+config/*.local.*
+
+# ==============================================
+# Баз данных
+# ==============================================
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# PostgreSQL дампы
+*.dump
+*.backup
+*.sql.gz
+
+# Миграции (кроме основной папки)
+!migrations/
+migrations/versions/*.py
+!migrations/versions/*.py.example
+migrations/script.py.mako
+
+# ==============================================
+# Фронтенд (если будет)
+# ==============================================
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Логи пакетных менеджеров
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Билды фронтенда
+dist/
+build/
+.next/
+out/
+.nuxt/
+
+# Кэш
+.cache/
+
+# Парселы
+.parcel-cache/
+
+# ==============================================
+# Docker
+# ==============================================
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+!docker-compose.yml
+
+# Временные файлы Docker
+.docker/
+docker-data/
+docker-volumes/
+
+# ==============================================
+# Операционная система
+# ==============================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ==============================================
+# Логи
+# ==============================================
+
+# Логи приложения
+*.log
+logs/
+log/
+var/log/
+
+# Логи uvicorn
+uvicorn.log
+uvicorn-access.log
+uvicorn-error.log
+
+# ==============================================
+# Тестовые данные
+# ==============================================
+
+# Тестовые файлы
+test_data/
+test_files/
+fixtures/data/
+
+# ==============================================
+# Статические файлы (загруженные пользователем)
+# ==============================================
+
+uploads/
+media/
+static/uploads/
+static/media/
+
+# ==============================================
+# Документация
+# ==============================================
+
+# Генерируемая документация
+docs/_build/
+site/
+
+# ==============================================
+# Прочее
+# ==============================================
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Резервные копии
+*.bak
+*.backup
+*.save
+
+# Архивы
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Файлы сериализации
+*.pickle
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==============================================
+# Task Manager специфичные
+# ==============================================
+
+# Экспорты и отчеты
+exports/
+reports/
+
+# Кэш задач
+.celery/
+celerybeat-schedule
+celerybeat.pid
+
+# Файлы сессий
+*.session
+*.session.*
+
+# Аватарки пользователей (кешированные)
+avatars/cache/
